@@ -1,0 +1,6 @@
+{
+  "name": "AgroNova",
+  "description": "Plataforma de mercado agrícola para conectar productores y compradores con herramientas de administración, perfiles públicos y compras orgánicas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
