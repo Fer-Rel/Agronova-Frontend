@@ -102,7 +102,7 @@ export const Login: React.FC<LoginProps> = ({ onSuccess, onNavigateToRegister })
                     </div>
                     <div className="relative">
                       <input type={showPassword ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm outline-none" required />
-                      <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400"><Eye size={18} /></button>
+                      <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-emerald-600 transition-colors">{showPassword? <EyeOff size={18} /> :<Eye size={18} />} </button>
                     </div>
                   </div>
                   <button type="submit" className="w-full bg-emerald-600 text-white font-bold py-3.5 rounded-xl mt-6">Ingresar</button>
